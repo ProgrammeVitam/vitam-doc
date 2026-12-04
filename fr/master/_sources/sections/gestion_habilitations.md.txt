@@ -2833,6 +2833,8 @@ Liste des permissions qui peuvent être associées à :
 ||Lister le contenu du référentiel des services agents|agencies:read|
 ||Récupérer le référentiel pour une opération d’import de référentiel des services agents|agenciesreferential:id:read|
 
+|Service|Fonctionnalité|Permission correspondante|
+|:----|:----|:---|
 |Collecte|Création d’un projet de versement|project:create|
 ||Récupère la liste des projets de versement|project:read|
 ||Récupère la liste des projets de versement par critère de recherche|project:query:read|
@@ -2869,6 +2871,8 @@ Liste des permissions qui peuvent être associées à :
 ||Reclassification d'unités archivistiques d'une transaction|transaction:reclassification|
 ||Suppression d'unités archivistiques d'une transaction|transaction:deletion:action|
 
+|Service|Fonctionnalité|Permission correspondante|
+|:----|:----|:---|
 |Entrées|Récupérer l'accusé de réception pour une opération d'entrée donnée|ingests:id:archivetransfertreply:read|
 ||Récupérer le bordereau de versement pour une opération d'entrée donnée|ingests:id:manifests:read|
 ||Envoyer un SIP à Vitam afin qu'il en réalise l'entrée|ingests:create|
